@@ -1,3 +1,6 @@
+import pandas as pd
+
+
 def nettoyer_code_str(s: pd.Series, strip_leading_zero: bool = False) -> pd.Series:
     out = (
         s.astype("string")
